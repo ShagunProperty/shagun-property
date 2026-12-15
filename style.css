@@ -1,0 +1,901 @@
+
+/* ========== COMMON CSS ========== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f5fc;
+    color: #222;
+    transition: 0.3s;
+}
+
+:root {
+    --purple: #6425ed;
+    --dark-purple: #4312b0;
+    --light-purple: #eee7ff;
+    --white: #ffffff;
+}
+
+
+/* ========== NAVBAR ========== */
+
+.Header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 17px 5%;
+    background: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+.Header1 h2 {
+    font-size: 23px;
+    color: #222;
+}
+
+.Header1 span {
+    color: var(--purple);
+}
+
+.Header2 {
+    display: flex;
+    gap: 15px;
+}
+
+.Header2 a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    padding: 11px 17px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+.Header2 a:hover{
+    transform: scale(1,1.3);
+}
+
+.Header2 a:hover,
+.Header2 a.active {
+    background: var(--purple);
+    color: white;
+}
+
+.theme-btn {
+    border: none;
+    background: var(--light-purple);
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+/* ========== HOME SECTION ========== */
+
+.hero {
+    min-height: 650px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+
+    background:
+    linear-gradient(90deg,
+    rgba(15,12,41,0.90),
+    rgba(18,18,168,0.25)),
+    url("images/property.png");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-tag {
+    color: #d7c4ff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.hero-content h1 span {
+    color: #bba1ff;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    padding: 15px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--dark-purple);
+    transform: translateY(-4px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--purple);
+}
+
+
+/* ========== ABOUT SECTION ========== */
+
+.about {
+    padding: 90px 8%;
+    background: #f8f7fc;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image {
+    width: 50%;
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.experience {
+    position: absolute;
+    bottom: 20px;
+    right: -15px;
+    background: var(--purple);
+    color: white;
+    padding: 20px 28px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.experience h2 {
+    font-size: 30px;
+}
+
+.experience p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.about-content {
+    width: 50%;
+}
+
+.tag {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-content h1 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin: 18px 0;
+}
+
+.about-content h1 span {
+    color: var(--purple);
+}
+
+.description {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.about-points {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-point {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.about-point span {
+    background: var(--light-purple);
+    color: var(--purple);
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.about-point h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.about-point p {
+    font-size: 13px;
+    color: #777;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 28px;
+    background: var(--purple);
+    color: white;
+    padding: 14px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: var(--dark-purple);
+    transform: translateY(-3px);
+}
+
+
+/* About Statistics */
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: white;
+    padding: 30px;
+    margin-top: 70px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #0000000a;
+}
+
+.stats h2 {
+    font-size: 30px;
+    color: var(--purple);
+}
+
+.stats p {
+    color: #777;
+    margin-top: 8px;
+}
+
+
+/* ========== FEATURES SECTION ========== */
+
+.features {
+    padding: 85px 8%;
+    background: #f7f5fc;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.section-title h1 b {
+    color: var(--purple);
+}
+
+.section-title p {
+    color: #777;
+    line-height: 1.7;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 32px 25px;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px #6425ed20;
+    border-color: var(--purple);
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-purple);
+    color: var(--purple);
+    border-radius: 12px;
+    font-size: 29px;
+    margin-bottom: 22px;
+    transition: 0.3s;
+}
+
+.card:hover .icon {
+    background: var(--purple);
+    transform: rotate(8deg);
+}
+
+.card h2 {
+    font-size: 20px;
+    margin-bottom: 13px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #777;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--purple);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* ========== CONTACT SECTION ========== */
+
+.contact {
+    padding: 85px 8%;
+    background: #f8f7fc;
+}
+
+.contact-container {
+    display: flex;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px #00000010;
+}
+
+.contact-info {
+    width: 40%;
+    background: var(--purple);
+    color: white;
+    padding: 45px 35px;
+}
+
+.contact-info h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: #eee5ff;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.info-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.info-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff25;
+    border-radius: 10px;
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+.info-box h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.info-box p {
+    font-size: 13px;
+    color: #eee5ff;
+}
+
+.contact-form {
+    width: 60%;
+    padding: 45px;
+}
+
+.contact-form h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    display: flex;
+    gap: 20px;
+}
+
+.field {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.field label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    font-family: Arial;
+    transition: 0.3s;
+}
+
+.field input:focus,
+.field textarea:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px #6425ed15;
+}
+
+.field textarea {
+    height: 120px;
+    resize: none;
+}
+
+.send-btn {
+    background: var(--purple);
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: var(--dark-purple);
+    transform: translateY(-3px);
+}
+
+
+/* ========== FOOTER ========== */
+
+.footer {
+    background: #171329;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.footer h2 span {
+    color: #a98aff;
+}
+
+.footer > p {
+    color: #bbb;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #a98aff;
+}
+
+.footer .copyright {
+    border-top: 1px solid #ffffff25;
+    padding-top: 20px;
+}
+
+
+/* ========== DARK MODE ========== */
+
+body.dark {
+    background: #171329;
+    color: white;
+}
+
+body.dark .Header,
+body.dark .card,
+body.dark .stats,
+body.dark .contact-container {
+    background: #25213a;
+    color: white;
+}
+
+body.dark .Header1 h2,
+body.dark .Header2 a,
+body.dark .card h2,
+body.dark .about-point h3,
+body.dark .contact-form h2,
+body.dark .field label {
+    color: white;
+}
+
+body.dark .about,
+body.dark .features,
+body.dark .contact {
+    background: #171329;
+}
+
+body.dark .description,
+body.dark .card p,
+body.dark .about-point p,
+body.dark .stats p,
+body.dark .section-title p {
+    color: #c4bfd2;
+}
+
+body.dark .field input,
+body.dark .field textarea {
+    background: #302b45;
+    color: white;
+    border-color: #514967;
+}
+
+body.dark .stats {
+    box-shadow: none;
+}
+
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+@media(max-width: 900px) {
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 768px) {
+
+    .Header {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .Header2 {
+        gap: 3px;
+    }
+
+    .Header2 a {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero-content h1 {
+        font-size: 37px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 330px;
+    }
+
+    .experience {
+        right: 10px;
+    }
+
+    .about-content h1 {
+        font-size: 31px;
+    }
+
+    .stats {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .input-group {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .contact-form {
+        padding: 30px 22px;
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .section-title h1 {
+        font-size: 30px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* mobile responsive */
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .Header {
+        padding: 12px 5%;
+        flex-wrap: wrap;
+    }
+
+    .Header1 {
+        font-size: 22px;
+    }
+
+    .Header2 {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 12px;
+    }
+
+    .Header2 a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-image img {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .about-points {
+        justify-content: center;
+    }
+
+    .features-container,
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile Phone */
+@media (max-width: 480px) {
+
+    .Header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .Header2 {
+        gap: 12px;
+    }
+
+    .Header2 a {
+        font-size: 13px;
+    }
+
+    .theme-btn {
+        padding: 7px 10px;
+    }
+
+    .hero {
+        min-height: 65vh;
+        padding: 35px 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .hero button {
+        padding: 11px 18px;
+        font-size: 13px;
+        margin: 5px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .about-container {
+        padding: 30px 15px;
+    }
+
+    .about-content h2 {
+        font-size: 25px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .features-container,
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 22px 15px;
+    }
+
+    .contact-container {
+        padding: 20px 15px;
+    }
+
+    .contact-form,
+    .contact-info {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px 10px;
+    }
+}
+
+/* Prevent horizontal scrolling */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
